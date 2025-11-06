@@ -10,7 +10,7 @@
 a="hello World"
 b=10
 c=12.22
-d=("geeks","for","geeks")
+d=("welcome","to","bhopal")
 e=["varsha","sahu"]
 f={"varsha","sahu"}
 
@@ -20,4 +20,5 @@ print(type(b))
 print(type(c))
 print(type(d))
 print(type(e))
+
 print(type(f))
